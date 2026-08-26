@@ -3,8 +3,7 @@
 🎓 Estudante de Engenharia de Software na PUC-Campinas
 
 💻 Desenvolvedora de software em formação, interessada em desenvolvimento
-backend, bancos de dados e engenharia de software.
-
+de software, backend e bancos de dados.
 ---
 ## 🛠️ Tecnologias e Conhecimentos
 
@@ -33,7 +32,7 @@ backend, bancos de dados e engenharia de software.
 - VS Code
 ---
 
-## 🚀 Projetos
+## 🚀 Projetos 
 
 ### 📝 Nota Dez
 
@@ -50,7 +49,7 @@ A aplicação permite o gerenciamento de instituições, cursos, disciplinas, tu
 
 ### 🗳️ LAD.Py — Sistema de Votação Digital
 
-Sistema de votação digital desenvolvido em equipe durante o Projeto Integrador I de Engenharia de Software.
+Sistema acadêmico de votação digital desenvolvido em equipe durante o Projeto Integrador I de Engenharia de Software.
 
 O projeto foi desenvolvido em Python com integração a banco de dados MySQL, contemplando funcionalidades de gerenciamento de eleitores, candidatos, votação e apuração de resultados.
 
